@@ -1,0 +1,18 @@
+# Level 1 - Task 2 : City Analysis
+
+## Objective
+Perform city-wise analysis on the restaurant dataset to identify cities with the highest restaurant count and best average ratings.
+
+## Tasks Performed
+- Identified the city with the highest number of restaurants.
+- Calculated the average restaurant rating for each city.
+- Determined the city with the highest average rating.
+- Created visualizations for restaurant distribution by city.
+
+## Libraries Used
+- Pandas
+- Matplotlib
+
+## Conclusion
+This analysis provides insights into restaurant distribution and customer satisfaction across different cities.
+
